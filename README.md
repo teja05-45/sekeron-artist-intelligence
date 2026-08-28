@@ -164,6 +164,12 @@ See `.env.example`. All optional -- the pipeline runs fully deterministically
 with none of them set.
 
 ## Local run
+The `data/` folder is intentionally not included in this repository. Before
+running the pipeline, add the supplied dataset locally under `data/` (for
+example, `data/artists/{category}/{artist_id}/` with each artist's
+`profile.docx` and media files). The folder is ignored by Git and will not be
+pushed to GitHub.
+
 ```bash
 python run.py
 # equivalent to: python -m src.pipeline

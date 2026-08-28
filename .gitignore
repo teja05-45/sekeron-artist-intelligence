@@ -1,0 +1,23 @@
+# Environment variables and local virtual environments
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# Python bytecode, test, and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local datasets and generated outputs
+data/
+outputs/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

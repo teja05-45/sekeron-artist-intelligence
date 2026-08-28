@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./outputs:/app/outputs
+    env_file:
+      - path: .env
+        required: false
+    command: ["python", "run.py"]
+
+  test:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    command: ["python", "-m", "pytest", "-q"]
